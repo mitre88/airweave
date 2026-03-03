@@ -40,6 +40,7 @@ from airweave.domains.embedders.protocols import (
     SparseEmbedderProtocol,
     SparseEmbedderRegistryProtocol,
 )
+from airweave.domains.entities.protocols import EntityDefinitionRegistryProtocol
 from airweave.domains.oauth.protocols import (
     OAuth1ServiceProtocol,
     OAuth2ServiceProtocol,
@@ -120,6 +121,7 @@ class Container:
     # Source registries (shared across services)
     source_registry: SourceRegistryProtocol
     auth_provider_registry: AuthProviderRegistryProtocol
+    entity_definition_registry: EntityDefinitionRegistryProtocol
 
     # Collection service — domain service for collection lifecycle
     collection_service: CollectionServiceProtocol
